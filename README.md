@@ -1,113 +1,68 @@
 # Sistema Bancário Simples
 
-Um simulador de sistema bancário desenvolvido em Python que permite gerenciar clientes, contas bancárias e realizar operações básicas como saques, depósitos e consultas de saldo.
+Um simulador de sistema bancário desenvolvido em Python que permite gerenciar clientes, contas bancárias e realizar operações básicas com interface gráfica.
 
 ## 🎯 Funcionalidades
 
-- **Gestão de Clientes**: Criar e gerenciar informações de clientes (nome e CPF)
+- **Gestão de Clientes**: Criar clientes com nome, CPF e senha
 - **Múltiplas Contas**: Cada cliente pode ter várias contas bancárias
-- **Consultar Saldo**: Verificar o saldo disponível em uma conta
-- **Sacar**: Realizar saques com validações de saldo suficiente
+- **Consultar Saldo**: Verificar o saldo disponível de cada conta
+- **Sacar**: Realizar saques com validação de saldo suficiente
 - **Depositar**: Realizar depósitos em contas
-- **Menu Interativo**: Interface simples e intuitiva via linha de comando
+- **Transferir Saldo**: Transferir valores entre contas
+- **Interface Gráfica**: Com `customtkinter`
+- **Persistência de Dados**: Com SQLite
+- **CPF e senha guardados com hash**: proteção adicional dos dados
 
 ## 📋 Pré-requisitos
 
-- Python 3.6 ou superior
+- Python 3.10 ou superior
+- `tkinter` instalado (normalmente já vem com o Python)
+- `customtkinter`
 
-## 🚀 Como Usar
+## 🛠️ Instalação
 
-1. **Executar a aplicação:**
+No terminal do projeto:
 
-```bash
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+Se usar `cmd`:
+
+```cmd
+python -m venv .venv
+.venv\Scripts\activate.bat
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+## 🚀 Como executar
+
+```powershell
 python app.py
 ```
 
-2. **Primeira execução:**
-   - A aplicação carrega um cliente padrão (Ana) com duas contas:
-     - Conta Corrente (0001) - Saldo inicial: R$ 1.000,00
-     - Conta Poupança (0002) - Saldo inicial: R$ 200,00
+## 📁 Estrutura do projeto
 
-3. **Operações disponíveis:**
+- `app.py` — ponto de entrada da aplicação
+- `ui.py` — interface gráfica
+- `database.py` — camada de banco de dados
+- `database.db` — arquivo SQLite gerado automaticamente
+- `requirements.txt` — dependências do projeto
 
-| Opção | Descrição |
-|-------|-----------|
-| 1 | Ver saldo da conta selecionada |
-| 2 | Realizar um saque |
-| 3 | Realizar um depósito |
-| 4 | Sair da aplicação |
+## 💡 Observações
 
-## 📝 Exemplo de Uso
-
-```
-Bem-vindo(a), Ana!
---------------------------------------------------
-Escolha uma opção:
-1 - Ver saldo
-2 - Sacar
-3 - Depositar
-4 - Sair
-
-Digite a opção desejada: 1
-
-Contas disponíveis:
-- Conta Corrente (0001)
-- Conta Poupança (0002)
-
-Digite o número da conta: 1
-Saldo atual da Conta Corrente (0001): R$ 1000.00
-```
-
-## 🏗️ Estrutura do Código
-
-### Classe `Cliente`
-Gerencia as informações do cliente e suas contas bancárias.
-
-**Atributos:**
-- `nome`: Nome do cliente
-- `cpf`: CPF do cliente
-- `contas`: Lista de contas associadas ao cliente
-
-**Métodos:**
-- `adicionar_conta(conta)`: Adiciona uma conta à lista do cliente
-- `buscar_conta(numero_conta)`: Busca uma conta pelo número
-
-### Classe `ContaBancaria`
-Gerencia as operações de uma conta bancária.
-
-**Atributos:**
-- `numero_conta`: Identificador único da conta
-- `nome_conta`: Nome descritivo da conta
-- `agencia`: Número da agência
-- `saldo`: Saldo disponível
-- `titular`: Referência ao cliente titular
-
-**Métodos:**
-- `consultar_saldo()`: Retorna o saldo atual
-- `sacar(valor)`: Realiza um saque com validações
-- `depositar(valor)`: Realiza um depósito com validações
-
-## ⚠️ Validações Implementadas
-
-- ✅ Valores de saque e depósito devem ser positivos
-- ✅ Saque só é permitido com saldo disponível
-- ✅ Saldo insuficiente bloqueia o saque
-- ✅ Números de conta com menos de 4 dígitos são preenchidos com zeros
-
-## 💡 Possíveis Melhorias
-
-- Adicionar persistência de dados (salvar em arquivo ou banco de dados)
-- Implementar histórico de transações
-- Adicionar sistema de autenticação/senha
-- Criar interface gráfica (GUI)
-- Adicionar testes unitários
-- Suportar transferências entre contas
-
-## 📄 Licença
-
-Este projeto é de código aberto e pode ser utilizado livremente.
+- O cadastro abre em janela própria e, após criar o cliente, essa janela é fechada
+- O login também é feito em janela separada do painel do cliente
+- Você pode criar contas adicionais pelo painel do cliente
+- A transferência é realizada entre contas do mesmo cliente
+- CPF e senha são armazenados de forma segura usando hash
 
 ## 👤 Autor
 
-Cleverson 
+Cleverson  
 Desenvolvido como simulador educacional de operações bancárias.
