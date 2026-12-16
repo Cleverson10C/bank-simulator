@@ -1,8 +1,14 @@
-# Sistema Bancário Simples
+# 🏦 Simulador Bancário
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CustomTkinter](https://img.shields.io/badge/CustomTkinter-527866?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+## 📋 Sobre o projeto
 
 Um simulador de sistema bancário desenvolvido em Python que permite gerenciar clientes, contas bancárias e realizar operações básicas com interface gráfica.
 
-## 🎯 Funcionalidades
+## ✨ Funcionalidades
 
 - **Gestão de Clientes**: Criar clientes com nome, CPF e senha
 - **Múltiplas Contas**: Cada cliente pode ter várias contas bancárias
@@ -14,13 +20,13 @@ Um simulador de sistema bancário desenvolvido em Python que permite gerenciar c
 - **Persistência de Dados**: Com SQLite
 - **CPF e senha guardados com hash**: proteção adicional dos dados
 
-## 📋 Pré-requisitos
+## 📦 Pré-requisitos
 
 - Python 3.10 ou superior
 - `tkinter` instalado (normalmente já vem com o Python)
 - `customtkinter`
 
-## 🛠️ Instalação
+## ⚙️ Instalação
 
 No terminal do projeto:
 
@@ -46,7 +52,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-## 📁 Estrutura do projeto
+## 🗂️ Estrutura do projeto
 
 - `app.py` — ponto de entrada da aplicação
 - `ui.py` — interface gráfica
@@ -54,7 +60,7 @@ python app.py
 - `database.db` — arquivo SQLite gerado automaticamente
 - `requirements.txt` — dependências do projeto
 
-## 💡 Observações
+## 📌 Observações
 
 - O cadastro abre em janela própria e, após criar o cliente, essa janela é fechada
 - O login também é feito em janela separada do painel do cliente
@@ -62,7 +68,12 @@ python app.py
 - A transferência é realizada entre contas do mesmo cliente
 - CPF e senha são armazenados de forma segura usando hash
 
-## 👤 Autor
+## 👨‍💻 Desenvolvedor
 
-Cleverson  
+**Cleverson dos Passos**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Cleverson10C-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cleverson10C)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-www.cleversondev.com.br-0F766E?style=for-the-badge)](https://www.cleversondev.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cleverson%20dos%20Passos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cleverson-dos-passos/)
+
 Desenvolvido como simulador educacional de operações bancárias.
