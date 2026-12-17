@@ -63,11 +63,15 @@ python app.py
 
 ## 🗂️ Estrutura do projeto
 
-- `app.py` — ponto de entrada da aplicação
-- `ui.py` — interface gráfica
-- `database.py` — camada de banco de dados
-- `database.db` — arquivo SQLite gerado automaticamente
-- `requirements.txt` — dependências do projeto
+```text
+bank-simulator/
+├── app.py            # Ponto de entrada do simulador
+├── ui.py             # Telas de cadastro, login, contas e movimentações simuladas
+├── database.py       # Persistência de clientes e contas e operações de saldo
+├── database.db       # Banco SQLite gerado localmente
+├── requirements.txt  # Dependências do aplicativo desktop
+└── README.md         # Documentação do projeto
+```
 
 ## 📌 Observações
 
