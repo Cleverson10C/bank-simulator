@@ -6,7 +6,16 @@
 
 ## 📋 Sobre o projeto
 
-Um simulador de sistema bancário desenvolvido em Python que permite gerenciar clientes, contas bancárias e realizar operações básicas com interface gráfica.
+O **Simulador Bancário** é uma aplicação desktop educacional para praticar cadastro de clientes, gerenciamento de contas e movimentação de saldos.
+
+### Como funciona na prática
+
+1. Cadastre um cliente e uma conta inicial. Após o login, o painel permite consultar o saldo e criar contas adicionais para o mesmo cliente.
+2. As operações simuladas incluem depósito, saque com verificação de saldo e transferência entre contas do próprio cliente.
+
+### Como o projeto é construído
+
+A interface usa CustomTkinter e os dados ficam em um banco SQLite local. Os valores movimentados pertencem à simulação.
 
 ## ✨ Funcionalidades
 
